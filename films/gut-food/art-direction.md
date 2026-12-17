@@ -1,0 +1,1 @@
+Inside the gut as a warm, friendly 3D clay world. Coral walls, teal mucus, mint and butter microbes with faces. Type: Baloo 2. Signature device: hungry microbes that look at the viewer. Slow, calm ending.

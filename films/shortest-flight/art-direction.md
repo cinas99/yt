@@ -1,0 +1,1 @@
+Mid-century travel poster in flat layers: sea teal, moss hills, heather, gorse yellow, cream plane with an orange stripe. Type: Jost (Futura lineage). Motion: one continuous flight in real time. Signature device: a stopwatch that really runs for 53 seconds and stops at touchdown.

@@ -1,0 +1,1 @@
+Pale yellow from the game's own theme colour, white word tiles, dark ink, four solved-group colours. Type: Rubik 900. Motion: one physical tile (ZAMEK) is pulled between three meanings. Signature device: the ZAMEK tile.

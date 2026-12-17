@@ -1,0 +1,635 @@
+{
+ "topics/space": {
+  "title": "How far is space?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Skok z balonu, wrząca woda i globus 2,4 mm: z każdego można zrobić Short.",
+  "order": 0,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-meter",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Jak daleko jest kosmos?"
+ },
+ "topics/first-inventions": {
+  "title": "3 million years of inventions in one day",
+  "type": "long",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Zegar 24-godzinny. Data igły jest najmniej pewna.",
+  "order": 1,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-clock",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "3 miliony lat wynalazków w jeden dzień"
+ },
+ "topics/one-bite": {
+  "title": "What happens after you swallow?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Zegar od pierwszego kęsa. Bez postaci z twarzami.",
+  "order": 2,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-clock",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Co się dzieje, gdy połkniesz kęs?"
+ },
+ "topics/gps": {
+  "title": "GPS and Einstein",
+  "type": "short",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Użyj wersji 3 pliku.",
+  "order": 3,
+  "recipe": {},
+  "changed": "",
+  "pl": "GPS i Einstein"
+ },
+ "topics/flight": {
+  "title": "World's shortest flight",
+  "type": "short",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "",
+  "order": 4,
+  "recipe": {},
+  "changed": "",
+  "pl": "Najkrótszy lot świata"
+ },
+ "topics/landed": {
+  "title": "Landed in 2024",
+  "type": "short",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Lot przez linię zmiany daty.",
+  "order": 5,
+  "recipe": {},
+  "changed": "",
+  "pl": "Lądowanie w 2024 roku"
+ },
+ "topics/stars": {
+  "title": "Closest to the stars",
+  "type": "short",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "",
+  "order": 6,
+  "recipe": {},
+  "changed": "",
+  "pl": "Najbliżej gwiazd"
+ },
+ "topics/gut": {
+  "title": "Feed your gut",
+  "type": "short",
+  "channel": "Science",
+  "status": "Film ready",
+  "note": "Ma postacie, które Ci się nie podobały. Zrobić od nowa albo pominąć.",
+  "order": 7,
+  "recipe": {},
+  "changed": "",
+  "pl": "Nakarm swoje jelita"
+ },
+ "topics/czworki": {
+  "title": "Czwórki promo",
+  "type": "short",
+  "channel": "Czwórki",
+  "status": "Film ready",
+  "note": "Po polsku. Na kanał Czwórek.",
+  "order": 8,
+  "recipe": {},
+  "changed": "",
+  "pl": "Czwórki: promo"
+ },
+ "topics/idea-01": {
+  "title": "Why don’t planes fly in a straight line?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: zakrzywiona trasa nad globusem.",
+  "order": 100,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Dlaczego samoloty nie lecą prosto?"
+ },
+ "topics/idea-02": {
+  "title": "What is under the deepest ocean?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: mała łódź podwodna nad ciemnym rowem.",
+  "order": 101,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Co jest pod najgłębszym oceanem?"
+ },
+ "topics/idea-03": {
+  "title": "How deep can we dig?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: jeden cienki otwór przez kolorowe warstwy.",
+  "order": 102,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Jak głęboko możemy kopać?"
+ },
+ "topics/idea-04": {
+  "title": "What if the Moon disappeared?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: puste niebo nad spokojnym morzem.",
+  "order": 103,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Co by było, gdyby zniknął Księżyc?"
+ },
+ "topics/idea-05": {
+  "title": "How do mountains grow?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: ta sama góra, mała i wysoka.",
+  "order": 104,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Jak rosną góry?"
+ },
+ "topics/idea-06": {
+  "title": "Why is the sky dark at night?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: pół błękitnego nieba, pół gwiazd.",
+  "order": 105,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Dlaczego nocą niebo jest ciemne?"
+ },
+ "topics/idea-07": {
+  "title": "How long would it take to walk around the Earth?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: jeden wędrowiec na małym globusie.",
+  "order": 106,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Ile trwałby spacer dookoła Ziemi?"
+ },
+ "topics/idea-08": {
+  "title": "What happens to your body when you stop eating sugar?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Temat o zdrowiu, więc dokładnie sprawdzić źródła medyczne.",
+  "order": 107,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Co się dzieje z ciałem, gdy przestajesz jeść cukier?"
+ },
+ "topics/idea-09": {
+  "title": "Who invented money?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: muszla obok karty płatniczej.",
+  "order": 108,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Kto wynalazł pieniądze?"
+ },
+ "topics/idea-10": {
+  "title": "How did people find the way before maps?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: mała łódka pod jasnymi gwiazdami.",
+  "order": 109,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Jak ludzie znajdowali drogę bez map?"
+ },
+ "topics/idea-11": {
+  "title": "Where does the wind come from?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: widoczny wiatr nad pustynią.",
+  "order": 110,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Skąd się bierze wiatr?"
+ },
+ "topics/idea-12": {
+  "title": "What is the loneliest place on Earth?",
+  "type": "long",
+  "channel": "Science",
+  "status": "Idea",
+  "note": "Miniatura: jedno światło na pustym oceanie.",
+  "order": 111,
+  "recipe": {
+   "Hook": "hook-question",
+   "Device": "dev-none",
+   "Look": "look-3d",
+   "Voice": "voice-kokoro",
+   "Ending": "end-slow"
+  },
+  "changed": "",
+  "pl": "Jakie jest najbardziej samotne miejsce na Ziemi?"
+ },
+ "tech/remotion": {
+  "group": "Video",
+  "name": "Remotion",
+  "on": true,
+  "note": "Tworzy każdy film. Za darmo dla zespołów do trzech osób.",
+  "order": 0
+ },
+ "tech/ffmpeg": {
+  "group": "Video",
+  "name": "FFmpeg",
+  "on": true,
+  "note": "Łączy części i ustawia głośność.",
+  "order": 1
+ },
+ "tech/hyperframes": {
+  "group": "Video",
+  "name": "GSAP",
+  "on": true,
+  "note": "Działa w Remotion. Darmowy na standardowej licencji GSAP.",
+  "order": 2
+ },
+ "tech/threejs": {
+  "group": "Pictures",
+  "name": "Three.js",
+  "on": true,
+  "note": "Krajobrazy 3D, które lubisz.",
+  "order": 3
+ },
+ "tech/blender": {
+  "group": "Pictures",
+  "name": "Blender",
+  "on": false,
+  "note": "Działa tutaj, ale wolno bez karty graficznej.",
+  "order": 4
+ },
+ "tech/manim": {
+  "group": "Pictures",
+  "name": "Manim",
+  "on": false,
+  "note": "Do matematyki. Nie dał się tu zainstalować.",
+  "order": 5
+ },
+ "tech/lottie": {
+  "group": "Pictures",
+  "name": "Lottie",
+  "on": false,
+  "note": "Małe gotowe animacje. Prosty test się udał.",
+  "order": 6
+ },
+ "tech/kokoro": {
+  "group": "Voice and sound",
+  "name": "Głos Kokoro",
+  "on": true,
+  "note": "Angielski lektor.",
+  "order": 7
+ },
+ "tech/piper": {
+  "group": "Voice and sound",
+  "name": "Głos Piper",
+  "on": true,
+  "note": "Polski lektor. Przed płatną reklamą sprawdź licencję głosu.",
+  "order": 8
+ },
+ "tech/own": {
+  "group": "Voice and sound",
+  "name": "Twoje nagranie",
+  "on": false,
+  "note": "Włącz, gdy zechcesz nagrywać.",
+  "order": 9
+ },
+ "tech/sphinx": {
+  "group": "Voice and sound",
+  "name": "PocketSphinx",
+  "on": true,
+  "note": "Dopasowuje napisy do angielskiej mowy.",
+  "order": 10
+ },
+ "tech/numpy": {
+  "group": "Voice and sound",
+  "name": "Muzyka z Pythona",
+  "on": true,
+  "note": "Własna muzyka i efekty.",
+  "order": 11
+ },
+ "tech/content-skills": {
+  "group": "Research",
+  "name": "content-skills",
+  "on": true,
+  "note": "Tylko tekst, bez kodu do uruchomienia. Licencja MIT.",
+  "order": 12
+ },
+ "tech/scout": {
+  "group": "Research",
+  "name": "YouTube Scout",
+  "on": false,
+  "note": "Bezpieczeństwo niesprawdzone. Zostaw wyłączone.",
+  "order": 13
+ },
+ "skills/hook-question": {
+  "group": "Hook",
+  "name": "Zadaj jedno pytanie",
+  "on": true,
+  "note": "Użyte we wszystkich trzech długich filmach.",
+  "order": 0,
+  "base": true
+ },
+ "skills/hook-number": {
+  "group": "Hook",
+  "name": "Zacznij od zaskakującej liczby",
+  "on": true,
+  "note": "Liczba, która brzmi źle, ale jest prawdziwa.",
+  "order": 1,
+  "base": false
+ },
+ "skills/hook-myth": {
+  "group": "Hook",
+  "name": "Popraw popularne przekonanie",
+  "on": true,
+  "note": "„Tak uczyli w szkole. To nieprawda”.",
+  "order": 2,
+  "base": false
+ },
+ "skills/dev-none": {
+  "group": "Device",
+  "name": "Nic z boku",
+  "on": true,
+  "note": "Pełny obraz.",
+  "order": 3,
+  "base": true
+ },
+ "skills/dev-meter": {
+  "group": "Device",
+  "name": "Miernik wysokości",
+  "on": true,
+  "note": "Z filmu o kosmosie.",
+  "order": 4,
+  "base": false
+ },
+ "skills/dev-clock": {
+  "group": "Device",
+  "name": "Biegnący zegar",
+  "on": true,
+  "note": "Z filmów o jedzeniu i wynalazkach.",
+  "order": 5,
+  "base": false
+ },
+ "skills/dev-map": {
+  "group": "Device",
+  "name": "Trasa na mapie",
+  "on": true,
+  "note": "Do podróży i historii.",
+  "order": 6,
+  "base": false
+ },
+ "skills/look-3d": {
+  "group": "Look",
+  "name": "Spokojny krajobraz 3D",
+  "on": true,
+  "note": "Na razie podoba Ci się najbardziej.",
+  "order": 7,
+  "base": true
+ },
+ "skills/look-cut": {
+  "group": "Look",
+  "name": "Blok w przekroju",
+  "on": true,
+  "note": "Pokazuje warstwy, jak ściana żołądka.",
+  "order": 8,
+  "base": false
+ },
+ "skills/look-scale": {
+  "group": "Look",
+  "name": "Ogromne i malutkie obiekty",
+  "on": true,
+  "note": "Porównuje rozmiary obok siebie.",
+  "order": 9,
+  "base": false
+ },
+ "skills/voice-kokoro": {
+  "group": "Voice",
+  "name": "Głos Kokoro",
+  "on": true,
+  "note": "Obecny lektor.",
+  "order": 10,
+  "base": true
+ },
+ "skills/voice-own": {
+  "group": "Voice",
+  "name": "Twój własny głos",
+  "on": false,
+  "note": "Włącz, gdy możesz nagrywać.",
+  "order": 11,
+  "base": false
+ },
+ "skills/end-slow": {
+  "group": "Ending",
+  "name": "Spokojne zakończenie",
+  "on": true,
+  "note": "Około sześciu spokojnych sekund po ostatnim słowie.",
+  "order": 12,
+  "base": true
+ },
+ "skills/end-callback": {
+  "group": "Ending",
+  "name": "Powrót do pierwszego pytania",
+  "on": true,
+  "note": "Odpowiada na początek jednym zdaniem.",
+  "order": 13,
+  "base": false
+ },
+ "skills/end-next": {
+  "group": "Ending",
+  "name": "Zapowiedź następnego filmu",
+  "on": true,
+  "note": "Najlepiej, gdy następny film już jest na kanale.",
+  "order": 14,
+  "base": false
+ },
+ "tech/hf": {
+  "group": "Video",
+  "name": "HyperFrames",
+  "note": "Sam program się uruchamia. Zostaje w zapasie.",
+  "on": false,
+  "order": 2.5
+ },
+ "tech/om-guides": {
+  "group": "Research",
+  "name": "Instrukcje OpenMontage",
+  "note": "Część OpenMontage, licencja AGPL. Używamy zasad, nie kopiujemy tekstu.",
+  "on": true,
+  "order": 12.5
+ },
+ "skills/hook-impossible": {
+  "group": "Hook",
+  "name": "Pokaż coś niemożliwego",
+  "note": "„This plane took off in 2025, and landed in 2024.” Wyjaśnij to przed końcem.",
+  "on": true,
+  "order": 20,
+  "base": false
+ },
+ "skills/hook-promise": {
+  "group": "Hook",
+  "name": "Obiecaj coś z terminem",
+  "note": "„This plane will land before this video ends.” Obietnicy trzeba dotrzymać.",
+  "on": true,
+  "order": 21,
+  "base": false
+ },
+ "skills/hook-compare": {
+  "group": "Hook",
+  "name": "Zaskakujące porównanie",
+  "note": "„Kosmos jest bliżej niż Kraków od Warszawy.” Sprawdź obie liczby.",
+  "on": true,
+  "order": 22,
+  "base": false
+ },
+ "skills/att-change": {
+  "group": "Attention",
+  "name": "Nowy obraz co 8–10 sekund",
+  "note": "W Shorcie częściej, nawet co 2–3 sekundy.",
+  "on": true,
+  "order": 30,
+  "base": true
+ },
+ "skills/att-but": {
+  "group": "Attention",
+  "name": "„Ale” i „dlatego”",
+  "note": "Każda scena wynika z poprzedniej. Unikaj „a potem”.",
+  "on": true,
+  "order": 31,
+  "base": false
+ },
+ "skills/att-open": {
+  "group": "Attention",
+  "name": "Jedno otwarte pytanie",
+  "note": "Zadaj je na początku, odpowiedz dopiero pod koniec.",
+  "on": true,
+  "order": 32,
+  "base": false
+ },
+ "skills/att-words": {
+  "group": "Attention",
+  "name": "Ruchome słowa (GSAP)",
+  "note": "Tylko liczby i słowa kluczowe, równo z głosem.",
+  "on": true,
+  "order": 33,
+  "base": false
+ },
+ "skills/att-silence": {
+  "group": "Attention",
+  "name": "Cisza przed faktem",
+  "note": "Pół sekundy do sekundy ciszy tuż przed najważniejszą liczbą.",
+  "on": true,
+  "order": 34,
+  "base": false
+ },
+ "skills/end-loop": {
+  "group": "Ending",
+  "name": "Pętla",
+  "note": "Ostatnie zdanie prowadzi do pierwszego. Najlepsze w Shorts.",
+  "on": true,
+  "order": 40,
+  "base": false
+ },
+ "skills/end-ask": {
+  "group": "Ending",
+  "name": "Pytanie do komentarzy",
+  "note": "„Would you fly it?” Jedno łatwe pytanie.",
+  "on": true,
+  "order": 41,
+  "base": false
+ }
+}

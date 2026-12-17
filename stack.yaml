@@ -1,0 +1,21 @@
+# true = używaj, false = pomiń
+"Video":
+  "Remotion": true
+  "FFmpeg": true
+  "GSAP": true
+  "HyperFrames": false
+"Pictures":
+  "Three.js": true
+  "Blender": false
+  "Manim": false
+  "Lottie": false
+"Voice and sound":
+  "Głos Kokoro": true
+  "Głos Piper": true
+  "Twoje nagranie": false
+  "PocketSphinx": true
+  "Muzyka z Pythona": true
+"Research":
+  "content-skills": true
+  "Instrukcje OpenMontage": true
+  "YouTube Scout": false

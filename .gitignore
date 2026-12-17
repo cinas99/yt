@@ -1,0 +1,8 @@
+*.mp4
+*.mov
+node_modules/
+.venv/
+.env*
+__pycache__/
+work/
+!films/*/work/

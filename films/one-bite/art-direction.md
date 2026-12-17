@@ -1,0 +1,1 @@
+The inside of the body as a quiet low-poly landscape: caves, lakes, reed valleys and reefs, in plum, coral, amber and teal. No characters. Type: Archivo. Signature device: a clock counting the time since the bite.
