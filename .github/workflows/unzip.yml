@@ -1,0 +1,28 @@
+name: Unpack zip
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and save
+        run: |
+          set -e
+          ls yt-repo*.zip >/dev/null 2>&1 || { echo "No zip to unpack"; exit 0; }
+          for z in yt-repo*.zip; do
+            rm -rf /tmp/new && mkdir /tmp/new
+            unzip -q "$z" -d /tmp/new
+            cp -a /tmp/new/yt/. .
+            git rm -q --cached "$z" && rm "$z"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git add -f docs
+          git commit -q -m "Unpack yt-repo.zip"
+          git push origin HEAD:main
